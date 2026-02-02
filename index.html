@@ -1,0 +1,454 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games WebSite</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            padding: 0;
+            background-image:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url(multi-colored-psychedelic-background.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+        }
+      
+        .header-section{
+           position: relative;
+           width: 100%;
+           height: 80px;
+           border-radius: 5px;
+           color: transparent;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           overflow: hidden;
+           border: 2px solid black;
+           background-image:linear-gradient(rgba(186, 227, 172, 0.65),rgba(0,0,0,0.65)), url(multi-colored-psychedelic-background.jpg);
+        }
+
+        .main-heading{
+            display: inline-block;
+          font-family: Arial, Helvetica, sans-serif;
+          color:gray;
+          font-weight: bold;
+         animation: leftMovement 4s linear infinite alternate;
+         /* background-image: url(oliver-guhr-Qs3ALnjkwF4-unsplash.jpg);
+         background-size: cover;
+         background-position: center;
+         background-clip: text;
+         -webkit-background-clip: text;  */
+        }
+       
+        @keyframes leftMovement{
+        0%{
+            transform: translateX(-400px);
+        }
+        50%{
+            transform: translateX(0);
+        }
+        100%{
+            transform: translateX(400px);
+        }
+    }
+
+        .button-box{
+           position: absolute;
+           right: 20px;
+           display: flex;
+           gap: 15px;
+           
+        }
+
+
+        @media (max-width:768px) {
+            .card{
+                flex-direction:column;
+                width: 95%;
+                margin: auto;
+            }
+
+            .card img{
+                width: 100%;
+                height: auto;
+                border-radius: 10px;
+            }
+
+            .card h3,.card p{
+              text-align: center;
+            }
+
+            .box-button{
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+                margin-left: 0;
+
+            
+            }
+
+            .card h3{
+             font-size: 22px;
+
+            }
+
+            .card p{
+                font-size: 14px;
+            }
+            
+        }
+
+
+        @media (max-width: 768px){
+            .header-section{
+                flex-direction: column;
+                height: auto;
+                padding: 15px;
+            }
+
+            .button-box{
+                margin-top: 10px;
+            }
+        }
+
+          .b1{
+            border-radius: 1.5rem;
+            color: black;
+          }
+
+          .b2{
+            border-radius: 1.5rem;
+            color: black;
+          }
+
+          .b1, .b2{
+            padding: 8px 13px;
+            border: 2px solid green;
+            background: transparent;
+            color: white;
+            transition: all 3.3 ease;
+          
+            
+          }
+
+        .b1:hover,.b2:hover{
+            background-color: green;
+            color: white;
+            transform: scale(1.2);
+           
+        }
+
+       .card1{
+        margin-left: 4rem;
+        margin-top: 2rem;
+        width: 1100px;
+        height: 320px;
+        border: 2px solid gray;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0 15px rgba(94, 252, 94, 0.7);
+       }
+        
+       .box2 h3{
+        font-size: 32px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-right: 7.5rem;
+        margin-left: 3.5rem;
+        color: gray;
+         box-shadow: 0 0 15px rgba(0, 255, 0, 0.7);
+         border-radius: 2rem;
+       }
+
+       .box1 img{
+        height: 320px;
+        width: 480px;
+        overflow: hidden;
+        border-top-right-radius: 1.5rem;
+         }
+
+          .box1 img:hover{
+            scale: 1.2;
+            transition: all ease 0.6s;
+            width: 500px;
+            /* height: 320px; */
+           
+          }
+
+       .card-para{
+        margin-left: 1rem;
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(97, 231, 97);
+        font-weight: bold;
+        margin-left: 2.9rem;
+       }
+
+       .box-button{
+         right: 20px;
+           display: flex;
+           gap: 40px;
+           margin-left: 10rem;
+           margin-top: 4rem;
+       }
+
+       .box-button1{
+          border-radius: 1.5rem;
+            color: black;
+       }
+
+       .box-button2{
+        border-radius: 1.5rem;
+            color: black;
+       }
+
+       .box-button1,
+       .box-button2{
+           padding: 8px 13px;
+            border: 2px solid green;
+            background: transparent;
+            color: rgb(5, 5, 5);
+            border-radius: 3rem;
+            transition: all 3.3 ease;
+            font-size: bold;
+       }
+       .box-button1:hover,.box-button2:hover{
+          background-color: green;
+            color: white;
+            transform: scale(1.2);
+       }
+       .footer-section{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 2rem;
+        flex-direction: column;
+       }
+
+       .footer-section h3{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        color: gray;
+        font-weight: bold;
+         animation: leftMovement 8s linear infinite alternate;
+       }
+    </style>
+</head>
+<body>
+    <div class="header-section">
+        <h1 class="main-heading">Welcome to Game Website</h1>
+       <div class="button-box">
+         <button class="b1">Login</button>
+        <button class="b2">Download</button>
+       </div>
+    </div>
+
+    <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp2259802.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty WW2</h3>
+            <p class="card-para">
+                **Call of Duty WWII** is a first person shooter set in World War Two featuring cinematic campaign multiplayer modes Nazi zombies intense battles historical realism teamwork weapons drama and immersion.</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+    </div>
+
+     <div class="card1">
+        <div class="box1">
+            <img class="box-img" src="https://wallpapercave.com/wp/uOYb3oa.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty 2 </h3>
+            <p class="card-para">
+               **Call of Duty 2** is a World War Two first person shooter featuring Allied campaigns intense battles realistic weapons immersive missions strong atmosphere historical settings and challenging enemy AI.
+</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+    </div>
+        
+     <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp1851905.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty 3</h3>
+            <p class="card-para">
+                **Call of Duty 3** is a World War Two first person shooter focusing on Normandy battles with multiple Allied perspectives intense combat cinematic missions improved graphics and teamwork-based gameplay.</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+    </div>
+
+     <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp9485471.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty 4</h3>
+            <p class="card-para">
+           **Call of Duty 4: Modern Warfare** is a modern era first person shooter with realistic warfare intense story iconic characters fast multiplayer and a shift from World War Two to modern combat.</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+    </div>
+
+      <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp2772255.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty World at War</h3>
+            <p class="card-para">
+                **Call of Duty: World at War** is a World War Two shooter set in Pacific and Eastern Fronts featuring brutal combat dark tone co-op campaign and the first appearance of Nazi Zombies.</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+    </div>
+
+      <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp8511123.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty MW 2</h3>
+            <p class="card-para">
+                **Call of Duty: Modern Warfare 2** is a modern military shooter featuring global conflicts iconic characters cinematic missions intense set pieces fast multiplayer and the introduction of Special Ops cooperative mode.</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+
+        
+
+        
+    </div>
+
+      <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp3964657.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty: Black Ops</h3>
+            <p class="card-para">
+                **Call of Duty: Black Ops** is a Cold War era shooter featuring covert operations psychological story iconic characters intense multiplayer classic weapons and the popular Zombies mode expanding the Call of Duty universe.
+</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+
+        
+
+        
+    </div>
+    
+       <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp13127005.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty: Modern Warfare 3</h3>
+            <p class="card-para">
+                **Call of Duty: Modern Warfare 3** continues the global war storyline with intense battles worldwide cinematic missions fast multiplayer survival mode and the conclusion of the Modern Warfare trilogy.
+</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+
+        
+
+        
+    </div>
+    
+
+       <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp658804.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty: Black Ops II</h3>
+            <p class="card-para">
+                **Call of Duty: Black Ops II** is a near-future shooter with branching story choices advanced technology iconic villain Raul Menendez fast multiplayer and expanded Zombies mode across multiple timelines.
+</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+
+        
+
+        
+    </div>
+    
+       <div class="card1">
+        <div class="box1">
+            <img src="https://c4.wallpaperflare.com/wallpaper/597/295/782/call-of-duty-call-of-duty-modern-warfare-iii-simon-ghost-riley-zombies-call-of-duty-black-ops-cold-war-zombies-hd-wallpaper-preview.jpg" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty: Ghosts</h3>
+            <p class="card-para">
+                **Call of Duty: Ghosts** is a modern military shooter set after a global disaster featuring a new squad story dynamic maps unique alien Extinction mode and a darker serious tone.
+</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+
+        
+
+        
+    </div>
+    
+       <div class="card1">
+        <div class="box1">
+            <img src="https://wallpapercave.com/wp/wp2398790.png" alt="">
+        </div>
+        <div class="box2">
+            <h3 class="card-headimg">Call of Duty: Advanced Warfare</h3>
+            <p class="card-para">
+                **Call of Duty: Advanced Warfare** is a futuristic shooter featuring exoskeleton movement boost jumps advanced weapons a powerful villain cinematic story fast multiplayer and a new era of high-tech combat.
+</p>
+               <div class="box-button">
+                                <button class="box-button1">Download</button>
+                <button class="box-button2">Details</button>
+               </div>
+        </div>
+
+        
+
+        
+    </div>
+    
+   
+     <div class="footer-section">
+        <h3>Thanks For Visit Our Website.</h3>
+       
+    </div> 
+
+   
+</body>
+</html>
